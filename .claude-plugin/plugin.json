@@ -1,0 +1,8 @@
+{
+  "name": "script-to-cartoon",
+  "version": "1.0.0",
+  "description": "Turn a script into a vertical cut-out cartoon video with voice-over, camera moves and sound.",
+  "author": { "name": "ddas94", "url": "https://github.com/ddas94" },
+  "license": "MIT",
+  "keywords": ["cartoon", "animation", "shorts", "video", "explainer"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "script-to-cartoon",
+  "description": "A skill that turns a script into a cut-out cartoon video.",
+  "owner": { "name": "ddas94" },
+  "plugins": [
+    {
+      "name": "script-to-cartoon",
+      "source": "./",
+      "description": "Turn a script into a vertical cut-out cartoon video with voice-over, camera moves and sound."
+    }
+  ]
+}
